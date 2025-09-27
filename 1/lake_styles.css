@@ -1,0 +1,149 @@
+/*Jiaying Gu 24009380*/
+
+/* Character set */
+@charset "utf-8";
+
+@font-face {
+  font-family:"DobkinPlain";
+  src: url(DobkinPlain.woff);
+}
+
+@font-face {
+    font-family: 'CAC Champagne';
+    src: url('cac_champagne.ttf') format('truetype');
+}
+
+/*lake_logo*/
+img{
+    display: block;
+    padding: 0;
+    width: 100%;
+    height: auto;
+    margin: 0;
+}
+
+/* --- Header & Navigation Bar --- */
+header .nav {
+  display: flex;
+  justify-content: space-around;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  background-color: #794c6a;
+}
+header .nav li {
+  display: inline-block;
+}
+header .nav li a {
+  display: block;
+  padding: 6px 12px;
+  text-decoration: none;
+  color: rgba(219, 215, 215, 0.8);
+  font-size: small;
+
+}
+header .nav li a:hover {
+  background-color: rgba(192, 185, 185, 0.12);
+  color: #fff;
+}
+
+/* left */
+#leftcol {
+  background-color: #000;
+  color: white;
+  padding: 0 20px 20px;
+}
+#leftcol h1 {
+  padding-top: 8px;
+  padding-bottom: 5px;
+  font-family:CAC Champagne;
+  font-size: 44px;
+  color: white;
+  margin: auto;
+}
+
+/* Ensure the main photo stretches to the yellow borders */
+#leftcol img {
+  display: block;
+  width: calc(100% + 40px);/* expand beyond leftcol padding */
+  margin: 0 -20px;          
+}
+
+
+/* Notes */
+aside.notes {
+  background-color: #e0b196;
+  padding: 10px;
+  color: white;
+  line-height: 1.6;
+}
+aside.notes a{
+  color: #f09090;
+}
+#leftcol aside h2 {
+   font-family:inherit;
+  text-align: center;
+  color: white;
+  margin-top: 0;
+}
+
+/* Events */
+aside.events {
+  background-color: #d6c163;
+  padding: 10px;
+  color: rgb(235, 234, 234);
+   line-height: 1.6;
+}
+aside.events dd{
+  margin: 10px;
+}
+
+/*rightcolunm*/
+#rightcol {
+  background-color: #4e2740;
+  color: white;
+}
+
+
+#righhtcol dl{
+
+  display: block;
+  justify-content: center;
+  align-content: center;
+}
+
+/*titile*/
+#rightcol dt {
+  font-family: "CAC Champagne", cursive;
+  font-size: 28px;
+  margin-top: 16px;
+  margin-bottom: 14px;
+  margin-left: 11px;
+}
+
+/*mini-navigation*/
+#rightcol dd {
+  display: block;
+  margin-left: 25px;
+  font-size: small;
+  line-height: 1.35;
+}
+
+#rightcol dd a {
+  color: rgba(185, 180, 180, 0.8);/* semi-transparent colour*/
+  text-decoration: none;
+  transition: color .2s ease;
+}
+
+#rightcol dd a:hover {
+  color: rgba(255,255,255,1);
+  text-decoration: underline;
+}
+
+#rightcol blockquote {
+  margin-top:70px;
+  line-height: 1.6;
+  margin-left: 8px;
+  margin-right: 5px;
+  color: #f3a8ea;
+}
